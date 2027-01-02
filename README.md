@@ -4,7 +4,7 @@
 
 Піксельна рольова гра з відкритим світом у дусі старої «Ґотики»: духи лісу, ворожі громади й жодної стрілки, яка покаже, куди йти.
 
-## [Завантажити 1.3](https://github.com/enot-tereveni/drova-forsaken-kin-ua/releases/latest/download/UA_drova_forsaken_kin.zip) (1,9 МБ)
+## [Завантажити 1.4](https://github.com/enot-tereveni/drova-forsaken-kin-ua/releases/latest/download/UA_drova_forsaken_kin.zip) (1,9 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/drova-forsaken-kin.html).
 
@@ -21,9 +21,9 @@
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. У грі: Options → Language → Українська. Це окрема мова.
 
-Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву. Цей встановлювач пробний: на Linux цієї гри ще ніхто не перевіряв. Якщо щось не так, напишіть нам.
 
-Прибрати переклад: `Uninstall_UA.bat`.
+Прибрати переклад: `Uninstall_UA.bat`, на Linux — `Uninstall_UA_Linux.sh`.
 
 Якщо в Майстерні Steam ви підписані на інший український переклад Drova, спершу відпишіться від нього.
 
