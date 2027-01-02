@@ -4,7 +4,7 @@
 
 Піксельна рольова гра з відкритим світом у дусі старої «Ґотики»: духи лісу, ворожі громади й жодної стрілки, яка покаже, куди йти.
 
-## [Завантажити 1.4](https://github.com/enot-tereveni/drova-forsaken-kin-ua/releases/latest/download/UA_drova_forsaken_kin.zip) (1,9 МБ)
+## [Завантажити 1.5](https://github.com/enot-tereveni/drova-forsaken-kin-ua/releases/latest/download/UA_drova_forsaken_kin.zip) (1,9 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/drova-forsaken-kin.html).
 
